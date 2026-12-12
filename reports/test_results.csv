@@ -1,0 +1,19 @@
+test,status,detail
+no_duplicate_txn_id,PASS,dups=0
+no_duplicate_budget_keys,PASS,
+no_nulls_in_required_fields,PASS,nulls=0
+amount_positive,PASS,
+txn_type_valid,PASS,
+net_amount_sign_matches_type,PASS,
+dates_valid_and_in_2025,PASS,
+row_count_at_least_2500,PASS,rows=2702
+python_vs_sql_total_net_spend,PASS,python=2158028.92 sql=2158028.92
+python_vs_sql_monthly_totals,PASS,months=12
+kpis_json_matches_sql_total,PASS,kpi=2158028.92
+fact_category_fk,PASS,
+fact_payment_mode_fk,PASS,
+budget_category_fk,PASS,
+sqlite_foreign_key_check_empty,PASS,
+no_silent_row_loss,PASS,raw=2732 dups=30 clean=2702
+budget_covers_all_category_months,PASS,
+month_end_dates_present,PASS,month_end_rows=140

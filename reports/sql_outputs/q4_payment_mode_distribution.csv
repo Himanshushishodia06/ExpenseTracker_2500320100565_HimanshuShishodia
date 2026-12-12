@@ -1,0 +1,6 @@
+mode_name,mode_type,txn_count,net_spend,avg_txn_value,pct_of_txns,pct_of_spend
+UPI,Digital,1207,862291.93,749.78,44.67,39.96
+Credit Card,Card,545,458491.92,929.23,20.17,21.25
+Net Banking,Digital,275,418042.39,1572.79,10.18,19.37
+Debit Card,Card,376,230115.39,661.24,13.92,10.66
+Cash,Cash,299,189087.29,656.52,11.07,8.76

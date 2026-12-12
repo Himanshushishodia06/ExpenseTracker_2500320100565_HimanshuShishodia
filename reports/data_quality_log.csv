@@ -1,0 +1,14 @@
+issue,rule_applied,rows_affected
+raw_rows_loaded,count of rows read from data/raw/fact_transactions.csv,2732
+duplicate_txn_id,"keep first row per txn_id, drop later copies (logged, not silent)",30
+inconsistent_text_case_whitespace,"strip, collapse spaces, canonical spelling for merchant; Title Case txn_type",286
+invalid_date,impute from previous txn_id (IDs are date-ordered); flag date_imputed=1,22
+negative_amount,store amount as positive magnitude; direction lives in txn_type/net_amount,109
+negative_amount_typed_as_expense,negative amount + type Expense -> reclassify as Refund,15
+missing_category_inferred,fill from merchant->category map learned from labelled rows,50
+missing_category_uncategorised,no merchant match -> category_id 99 'Uncategorised',20
+dim_category_text_case_whitespace,strip + Title Case category_name,3
+dim_category_added_row,add category 99 'Uncategorised' so every fact row has a valid FK,1
+dim_payment_mode_text_case_whitespace,"strip, collapse spaces, map to canonical mode name",2
+dim_budget_checked,no issues injected; copied unchanged (120 = 10 categories x 12 months),0
+clean_rows_written,raw_rows - duplicates_dropped must equal this number,2702

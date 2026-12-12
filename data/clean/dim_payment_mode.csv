@@ -1,0 +1,6 @@
+payment_mode_id,mode_name,mode_type
+1,UPI,Digital
+2,Debit Card,Card
+3,Credit Card,Card
+4,Cash,Cash
+5,Net Banking,Digital
